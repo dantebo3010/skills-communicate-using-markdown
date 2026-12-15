@@ -6,3 +6,9 @@
 - [ ] Learn about [GitHub Pages](https://skills.github.com/#first-day-on-github).
 
 ## Review
+
+Today, I learned about a powerful video converter called FFmpeg. Here is a sample command:
+
+```bash
+ffmpeg -i input.mp4 output.avi
+```
